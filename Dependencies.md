@@ -12,3 +12,9 @@ A jQuery UI theme is required. The example below uses the "redmond" theme.
 <link rel="stylesheet" type="text/css" href="//code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
 ```
 
+#### IGV CSS ####
+
+```JavaScript
+<link rel="stylesheet" type="text/css" href="https://igv.org/web/beta/igv-beta.css">
+```
+
