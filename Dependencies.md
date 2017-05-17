@@ -21,6 +21,6 @@ A jQuery UI theme is required. The example below uses the "redmond" theme.
 #### Juicebox CSS ####
 
 ```JavaScript
-<link rel="stylesheet" type="text/css" href="dist/juicebox-bootstrap.css">
+<link rel="stylesheet" type="text/css" href="dist/juicebox.css">
 ```
 
