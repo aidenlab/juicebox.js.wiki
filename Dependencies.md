@@ -47,3 +47,9 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 ```JavaScript
 <script src="http://igv.org/web/beta/igv-beta.min.js"></script>
 ```
+
+#### Juicebox JS ####
+
+```JavaScript
+<script src="dist/juicebox.js"></script>
+```
