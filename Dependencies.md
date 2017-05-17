@@ -29,3 +29,21 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 <link rel="stylesheet" type="text/css" href="dist/juicebox.css">
 ```
 
+
+#### jQuery JS ####
+
+```JavaScript
+<script src="//code.jquery.com/jquery-1.12.4.min.js"></script>
+```
+
+#### jQuery UI JS ####
+
+```JavaScript
+<script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+```
+
+#### IGV JS ####
+
+```JavaScript
+<script src="http://igv.org/web/beta/igv-beta.min.js"></script>
+```
