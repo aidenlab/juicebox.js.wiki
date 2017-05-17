@@ -18,3 +18,9 @@ A jQuery UI theme is required. The example below uses the "redmond" theme.
 <link rel="stylesheet" type="text/css" href="https://igv.org/web/beta/igv-beta.css">
 ```
 
+#### Juicebox CSS ####
+
+```JavaScript
+<link rel="stylesheet" type="text/css" href="dist/juicebox-bootstrap.css">
+```
+
