@@ -1,5 +1,13 @@
-Google Fonts
+Font Awesome CSS
 ```JavaScript
-<link rel="stylesheet" type="text/css" href='https://fonts.googleapis.com/css?family=PT+Sans:400,700'>
-<link rel="stylesheet" type="text/css" href='https://fonts.googleapis.com/css?family=Open+Sans'>
+<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
 ```
+ 
+#### jQuery UI Theme CSS ####
+
+A jQuery UI theme is required. The example below uses the "redmond" theme.
+
+```JavaScript
+<link rel="stylesheet" type="text/css" href="//code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
+```
+
