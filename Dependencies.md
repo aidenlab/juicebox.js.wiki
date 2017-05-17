@@ -20,7 +20,12 @@ A jQuery UI theme is required. The example below uses the "redmond" theme.
 
 #### Juicebox CSS ####
 
+If you are embedding Juicebox in a **Bootstrap** context
 ```JavaScript
-<link rel="stylesheet" type="text/css" href="dist/juicebox.css">
+<link rel="stylesheet" type="text/css" href="dist/**juicebox**.css">
+```
+If you are embedding Juicebox in a **non-Bootstrap** context
+```JavaScript
+<link rel="stylesheet" type="text/css" href="dist/**juicebox-bootstrap**.css">
 ```
 
