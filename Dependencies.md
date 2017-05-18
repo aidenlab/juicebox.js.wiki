@@ -78,6 +78,8 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 <!-- Juicebox CSS-->
 <link rel="stylesheet" type="text/css" href="dist/juicebox-bootstrap.css">
 
+<!-- Underscore JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
 
 <!-- JQuery JS -->
 <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
