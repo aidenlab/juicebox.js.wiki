@@ -20,7 +20,9 @@ These are the CSS and Javascript files JuiceboxJS depends on:
 ### Usage
 Create a `div` container with `id=app-container`:
 
-`<div id="app-container">`
-`<!-- Juicebox app will appear here -->`
-`</div>`
+```JavaScript
+<div id="app-container">
+<!-- Juicebox app will appear here -->
+</div>
+```
 
