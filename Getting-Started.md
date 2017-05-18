@@ -26,3 +26,25 @@ Create a `div` container with `id=app-container`:
 </div>
 ```
 
+Add the following script
+
+```JavaScript
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        var browser,
+            reference;
+
+        reference =
+            {
+                id: "hg19",
+                fastaURL: "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/1kg_v37/human_g1k_v37_decoy.fasta",
+                cytobandURL: "https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/b37/b37_cytoband.txt"
+            };
+
+        browser = hic.createBrowser($('#app-container'), {reference: reference});
+    });
+</script>
+
+```
+
