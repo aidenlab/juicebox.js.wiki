@@ -63,36 +63,18 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 ### The complete package: copy and paste ###
 
 ```JavaScript
-<!-- Bootstrap CSS -->
+<!-- CSS -->
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
+<link rel="stylesheet" href="https://igv.org/web/beta/igv-beta.css">
+<link rel="stylesheet" href="dist/juicebox.css">
 
-<!-- Font Awesome CSS-->
-<link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-
-<!-- JQuery UI CSS -->
-<link rel="stylesheet" type="text/css" href="https://code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
-
-<!-- IGV CSS -->
-<link rel="stylesheet" type="text/css" href="https://igv.org/web/beta/igv-beta.css">
-
-<!-- Juicebox CSS-->
-<link rel="stylesheet" type="text/css" href="dist/juicebox-bootstrap.css">
-
-<!-- Underscore JS -->
+<!-- Javascript -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
-
-<!-- JQuery JS -->
 <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
-
-<!-- JQuery UI JS -->
 <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
-
-<!-- Bootstrap JS -->
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-
-<!-- IGV JS-->
 <script src="https://igv.org/web/beta/igv-beta.min.js"></script>
-
-<!-- Juicebox JS -->
 <script src="dist/juicebox.js"></script>
 ```
