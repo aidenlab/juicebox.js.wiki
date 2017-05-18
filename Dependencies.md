@@ -29,7 +29,6 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 <link rel="stylesheet" type="text/css" href="dist/juicebox.css">
 ```
 
-```
 #### Underscore (Beta Only) ####
 
 ```JavaScript
