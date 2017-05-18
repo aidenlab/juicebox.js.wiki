@@ -17,4 +17,9 @@ These are the CSS and Javascript files JuiceboxJS depends on:
 <script src="https://igv.org/web/beta/igv-beta.min.js"></script>
 <script src="dist/juicebox.js"></script>
 ```
+### Usage
+Create a `div` container with `id=app-container`:
+
+`<div id="app-container">`
+`</div>`
 
