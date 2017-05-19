@@ -22,7 +22,7 @@ A jQuery UI theme is required. The example below uses the "redmond" theme.
 
 If you are embedding Juicebox in a **Bootstrap** context
 ```JavaScript
-<link rel="stylesheet" type="text/css" href="dist/juicebox-bootstrap.css">
+<link rel="stylesheet" type="text/css" href="http://igv.org/web/jb/test/dist/juicebox-bootstrap.css">
 ```
 If you are embedding Juicebox in a **non-Bootstrap** context
 ```JavaScript
@@ -56,7 +56,7 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 #### Juicebox JS ####
 
 ```JavaScript
-<script src="dist/juicebox.js"></script>
+<script src="http://igv.org/web/jb/test/dist/juicebox.js"></script>
 ```
 
 
@@ -68,7 +68,7 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
 <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
 <link rel="stylesheet" href="https://igv.org/web/beta/igv-beta.css">
-<link rel="stylesheet" href="dist/juicebox.css">
+<link rel="stylesheet" href="http://igv.org/web/jb/test/dist/juicebox.css">
 
 <!-- Javascript -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
@@ -76,5 +76,5 @@ If you are embedding Juicebox in a **non-Bootstrap** context
 <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 <script src="https://igv.org/web/beta/igv-beta.min.js"></script>
-<script src="dist/juicebox.js"></script>
+<script src="http://igv.org/web/jb/test/dist/juicebox.js"></script>
 ```
