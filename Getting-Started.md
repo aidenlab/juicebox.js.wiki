@@ -32,8 +32,7 @@ Add the following script
 <script type="text/javascript">
     $(document).ready(function () {
 
-        var browser;
-        browser = hic.createBrowser($('#app-container'), {reference: reference});
+        var browser = hic.createBrowser($('#app-container'));
     });
 </script>
 
