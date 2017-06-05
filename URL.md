@@ -21,9 +21,10 @@ token | description
 6  | pixel size  (size of each bin in screen pixels)
 7  | normalization 
 
-track -  colon delimited string with the following tokens.  This parameter is repeated for each track
+track -  string encoding all tracks, with each track section delimited by tripple bars ("|||").  Each track is further delimited by a single bars ("|") with the following tokens.
 
 token | description
 ----- | --------
 1  | url to the track file
 2  | data range as a dash delimited string  (e.g. 0-50)
+3  | color string, any javascript recognized color declaration (e.g.  "rgb(100, 0, 0)"
