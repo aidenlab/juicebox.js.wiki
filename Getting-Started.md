@@ -38,3 +38,29 @@ Add the following script
 
 ```
 
+To load a .hic map file 
+
+```JavaScript
+  
+  browser.loadHicFile({
+         url: url,    //  url string or File object
+         name: name   //  display name for the map.  Optional, defaults to url
+  }
+
+```
+
+To load a track
+
+```JavaScript
+  
+  browser.loadTrack(config);
+
+```
+See https://github.com/igvteam/igv.js/wiki/Tracks for a description of the track config object.  The simplest possible track config contains a single property, the url.  For example
+
+```JavaScript
+  
+  browser.loadTrack({url: "http://hgdownload.cse.ucsc.edu/goldenPath/hg19/encodeDCC/wgEncodeBroadHistone/wgEncodeBroadHistoneGm12878H3k4me3StdSig.bigWig"});
+
+```
+
