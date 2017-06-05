@@ -1,13 +1,13 @@
-This pages documents the juicebox.js URL structure.  Note this is in active development and subject to change
+This pages documents the juicebox.js URL structure.  Note this is in active development and subject to change.
 
 Note:  all parameter values must be URL encoded
 
 Parameter | Description
 --------- | -----------
-hicUrl  | url to the current .hic file
-state  | string encoding current state of the map  (see below)
-colorScale | max value of the current color scale
-track | string encoding url to tracks and associated state (see below)
+hicUrl  | url to the current .hic file 
+state  | string encoding current state of the map  (see below)  
+colorScale | max value of the current color scale   (optional)
+track | string encoding url to tracks and associated state (optional, see below)
 
 state - comma separated string with following tokens
 
