@@ -1,6 +1,5 @@
-## Getting started with Juicebox on the Web
 
-The latest release is available at [aidenlab.org/juicebox](http://aidenlab.org/juicebox)
+### The latest release is available at [aidenlab.org/juicebox](http://aidenlab.org/juicebox)
 
 Begin by loading a contact map (hic) file using 'Load Contact Map'. The menu is searchable. 
 
