@@ -16,3 +16,5 @@ Browsing Directions:
 * Pan: Click & Drag
 * Sweep Zoom: ALT-Click & Drag 
 * Click 'Resolution' to toggle resolution lock
+
+You can also load 1d tracks (.bigwig, .bigbed, .wig, .bedgraph, .bed, .gff3, .gtf) and 2d annotations (.2d, cf https://github.com/theaidenlab/juicebox/wiki/Loading-Annotations-(Annotations-menu)#adding-2d-annotations).
