@@ -14,6 +14,7 @@ Heatmap pixels are colored from 0 (white) to {Color Scale} red. You can adjust {
 Browsing Directions:
 * Crosshairs: SHIFT
 * Pan: Click & Drag
+* Zoom: Double Click
 * Sweep Zoom: ALT-Click & Drag 
 * Click 'Resolution' to toggle resolution lock
 
