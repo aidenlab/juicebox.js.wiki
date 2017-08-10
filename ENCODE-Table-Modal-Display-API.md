@@ -7,5 +7,7 @@ This is Boostrap modal widget. See `juicebox-current.html` at the comment `<!-- 
 The Encode code base consists of three component objects.
 
 ### EncodeTable
-This object creates the table markup that is hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
+`EncodeTable` creates the table markup that is hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
 
+### EncodeDataSource
+`EncodeDataSource` is a general purpose object responsible for retrieving data and providing it in a form consumable by `EncodeTable`.
