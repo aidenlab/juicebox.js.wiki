@@ -28,8 +28,10 @@ dataSource.retrieveData(function () {
 });
 ```
 
+`EncodeTable` is responsible for building and feeding the table hosted in the modal. `createTableWithDataSource()` is the method used to do this. It takes dataSource as a parameter. Within this method it calls the following two methods on the dataSource:
+
 ### tableData()
-Your dataSource object must implement the `tableData()` instance method. 
+Your dataSource object must implement the `tableData()` instance method. This method is responsible for returning an array of 
 
 ### tableColumns()
 Your dataSource object must implement the `tableColumns()` instance method. 
