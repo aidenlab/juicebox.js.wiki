@@ -10,4 +10,10 @@ The Encode code base consists of three component objects.
 `EncodeTable` creates the table markup that is hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
 
 ### EncodeDataSource
-`EncodeDataSource` is a general purpose object responsible for retrieving data and providing it in a form consumable by `EncodeTable`.
+`EncodeDataSource` is a general purpose object responsible for retrieving data and mapping it into a format suitable for presentation by `EncodeTable`.
+
+### EncodeTableFormat
+`EncodeTableFormat` is an object that supports `EncodeDataSource` in the mapping of it's into format suitable for presentation by `EncodeTable`. 
+
+The objects are loosely coupled and can be designed however you like. The only real requirement are a handful of method signatures that must be implemented as follows:
+
