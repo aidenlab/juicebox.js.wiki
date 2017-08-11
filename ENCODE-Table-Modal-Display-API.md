@@ -6,18 +6,19 @@ This is Boostrap modal widget. See `juicebox-current.html` at the comment `<!-- 
 
 The Encode code base consists of three component objects.
 
-### EncodeTable
+## EncodeTable
 `EncodeTable` creates the table markup that is hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
 
-### EncodeDataSource
+## EncodeDataSource
 `EncodeDataSource` is a general purpose object responsible for retrieving data and mapping it into a format suitable for presentation by `EncodeTable`.
 
-### EncodeTableFormat
+## EncodeTableFormat
 `EncodeTableFormat` is an object that supports `EncodeDataSource` in the mapping of it's into format suitable for presentation by `EncodeTable`. 
 
-The objects are loosely coupled and can be designed however you like. The only real requirement are a handful of method signatures that must be implemented as follows:
+The dataSource and tableFormat objects are loosely coupled and can be designed however you like. `EncodeDataSource` and `EncodeTableFormat` are one implementation approach appropriate to ENCODE data. The only requirement are a few of method signatures that must be implemented as follows:
 
-`EncodeDataSource` must implement `retrieveData()`. This method takes a function object as a parameter. 
+### retrieveData()
+Your dataSource object must implement the `retrieveData()` instance method. This method takes a function object as a parameter. 
 
 Here is how it is used in `EncodeTable` where it is called on an instance of `EncodeDataSource` called `dataSource`. The `EncodeTable` instance method `createTableWithDataSource()` is called from within the function object passed as a parameter to `dataSource`:
 
@@ -27,3 +28,8 @@ dataSource.retrieveData(function () {
 });
 ```
 
+## tableData()
+Your dataSource object must implement the `tableData()` instance method. 
+
+## tableColumns()
+Your dataSource object must implement the `tableColumns()` instance method. 
