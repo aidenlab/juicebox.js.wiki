@@ -17,7 +17,7 @@ The Encode code base consists of three component objects.
 
 The objects are loosely coupled and can be designed however you like. The only real requirement are a handful of method signatures that must be implemented as follows:
 
-`EncodeDataSource` must implement a data retrieval method called `retrieveData()` that takes a function object as a parameter:
+`EncodeDataSource` must implement a data retrieval method called `retrieveData()` that takes a function object as a parameter. Here from within `EncodeTable` `retrieveData()` is called on `EncodeDataSource` instance `dataSource`. The `EncodeTable` instance method `createTableWithDataSource()` is called with `dataSource`:
 
 ```
 dataSource.retrieveData(function () {
