@@ -28,8 +28,8 @@ dataSource.retrieveData(function () {
 });
 ```
 
-## tableData()
+### tableData()
 Your dataSource object must implement the `tableData()` instance method. 
 
-## tableColumns()
+### tableColumns()
 Your dataSource object must implement the `tableColumns()` instance method. 
