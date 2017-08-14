@@ -44,7 +44,39 @@ Your dataSource object must implement the `tableData()` instance method which is
 ]
 ```
 
-In the `EncodeDataSource` implementation of dataSource `tableData()` is just a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableData()`.
+In the `EncodeDataSource` implementation of dataSource `tableData()` is a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableData()`.
 
 ### tableColumns()
-Your dataSource object must implement the `tableColumns()` instance method. This method returns an array of column headings and column widths.
+Your dataSource object must implement the `tableColumns()` instance method that returns an array of column headings and column widths. Here is an example returned by `EncodeDataSource`'s implementation of `tableColumns()`:
+
+```
+[
+  {
+    "title": "Assembly",
+    "width": "10%"
+  },
+  {
+    "title": "Cell Type",
+    "width": "10%"
+  },
+  {
+    "title": "Target",
+    "width": "10%"
+  },
+  {
+    "title": "Assay Type",
+    "width": "20%"
+  },
+  {
+    "title": "Output Type",
+    "width": "20%"
+  },
+  {
+    "title": "Lab",
+    "width": "20%"
+  }
+]
+```
+
+In the `EncodeDataSource` implementation of dataSource `tableColumns()` is a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableColumns()`.
+
