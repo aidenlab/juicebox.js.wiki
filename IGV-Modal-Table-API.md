@@ -1,4 +1,4 @@
-The IGV modal display API is a general purpose table display widget. When presented the table looks like this:
+The IGV modal table API is a general purpose table display widget. When presented the table looks like this:
 
 [[/img/encode-modal-table.jpg|encode modal table]]
 
