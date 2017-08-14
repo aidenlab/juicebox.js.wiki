@@ -1,26 +1,26 @@
-The ENCODE table modal display API is a general purpose table display widget. When presented the table looks like this:
+The IGV modal display API is a general purpose table display widget. When presented the table looks like this:
 
 [[/img/encode-modal-table.jpg|encode modal table]]
 
 This is Boostrap modal widget. See `juicebox-current.html` at the comment `<!-- ENCODE Modal -->`
 
-The Encode code base consists of three component objects.
+The code base consists of three component objects.
 
-## EncodeTable
-`EncodeTable` creates the table markup that is hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
+## IGVModalTable
+`IGVModalTable` creates the table markup hosted in the Bootstrap model. It also creates the event handlers and click handlers needed by the table.
 
 ## EncodeDataSource
-`EncodeDataSource` is a general purpose object responsible for retrieving data and mapping it into a format suitable for presentation by `EncodeTable`.
+`EncodeDataSource` is a general purpose object responsible for retrieving data and mapping it into a format suitable for presentation by `IGVModalTable`.
 
 ## EncodeTableFormat
-`EncodeTableFormat` is an object that supports `EncodeDataSource` in the mapping of it's into format suitable for presentation by `EncodeTable`. 
+`EncodeTableFormat` is an object that supports `EncodeDataSource` in the mapping of it's into format suitable for presentation by `IGVModalTable`. 
 
 The dataSource and tableFormat objects are loosely coupled and can be designed however you like. `EncodeDataSource` and `EncodeTableFormat` are one implementation approach appropriate to ENCODE data. The only requirement are a few of method signatures that must be implemented as follows:
 
 ### retrieveData()
 Your dataSource object must implement the `retrieveData()` instance method. This method takes a function object as a parameter. 
 
-Here is how it is used in `EncodeTable` where it is called on an instance of `EncodeDataSource` called `dataSource`. The `EncodeTable` instance method `createTableWithDataSource()` is called from within the function object passed as a parameter to `dataSource`:
+Here is how it is used in `IGVModalTable` where it is called on an instance of `EncodeDataSource` called `dataSource`. The `IGVModalTable` instance method `createTableWithDataSource()` is called from within the function object passed as a parameter to `dataSource`:
 
 ```
 dataSource.retrieveData(function () {
@@ -28,7 +28,7 @@ dataSource.retrieveData(function () {
 });
 ```
 
-`EncodeTable` is responsible for building and feeding the table hosted in the modal. `createTableWithDataSource()` is the method used to do this. It takes a dataSource object as a parameter. `createTableWithDataSource()` calls the following two methods on the dataSource:
+`IGVModalTable` is responsible for building and feeding the table hosted in the modal. `createTableWithDataSource()` is the method used to do this. It takes a dataSource object as a parameter. `createTableWithDataSource()` calls the following two methods on the dataSource:
 
 ### tableData()
 Your dataSource object must implement the `tableData()` instance method which is responsible for returning a list of rows - an array of arrays - that will fill the table. Here is an example row returned by `EncodeDataSource`'s implementation of `tableData()`:
@@ -83,7 +83,7 @@ In the `EncodeDataSource` implementation of dataSource `tableColumns()` is a pro
 ## Example
 Here is code snippet taken from `site/site.js`.
 
-If a pre-existing instance of `EncodeTable` exists `unbindAllMouseHandlers()` must be called before recreating.
+If a pre-existing instance of `IGVModalTable` exists `unbindAllMouseHandlers()` must be called before recreating.
 ```
 if (browser.encodeTable) {
 
@@ -114,11 +114,11 @@ Instantiate`EncodeDataSource` with assembly and tableFormat instance parameters.
 encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genomeId }, encodeTableFormat);
 ```
 
-Instantiate`EncodeTable` with:
+Instantiate`IGVModalTable` with:
 * parent jQuery object to host html table
 * hic.Browser instance reference
 * browser instance method to consume table data selected by user during interaction with table
 * dataSource object reference
 ```
-browser.encodeTable = new encode.EncodeTable($e, browser, browser.loadTrack, encodeDataSource);
+browser.encodeTable = new igv.IGVModalTable($e, browser, browser.loadTrack, encodeDataSource);
 ```
