@@ -80,3 +80,31 @@ Your dataSource object must implement the `tableColumns()` instance method that 
 
 In the `EncodeDataSource` implementation of dataSource `tableColumns()` is a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableColumns()`.
 
+## Example
+
+```
+if (browser.encodeTable) {
+
+    browser.encodeTable.unbindAllMouseHandlers();
+
+    $e.empty();
+    browser.encodeTable = undefined;
+}
+
+columnWidths =
+    {
+        'Assembly': '10%',
+        'Cell Type': '10%',
+        'Target': '10%',
+        'Assay Type': '20%',
+        'Output Type': '20%',
+        'Lab': '20%'
+    };
+
+encodeTableFormat = new encode.EncodeTableFormat({ columnWidths: columnWidths });
+
+encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genomeId }, encodeTableFormat);
+
+browser.encodeTable = new encode.EncodeTable($e, browser, browser.loadTrack, encodeDataSource);
+
+```
