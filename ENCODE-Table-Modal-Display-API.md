@@ -31,7 +31,20 @@ dataSource.retrieveData(function () {
 `EncodeTable` is responsible for building and feeding the table hosted in the modal. `createTableWithDataSource()` is the method used to do this. It takes a dataSource object as a parameter. `createTableWithDataSource()` calls the following two methods on the dataSource:
 
 ### tableData()
-Your dataSource object must implement the `tableData()` instance method. This method is responsible for returning a list of rows - an array of arrays that will fill the table. In the `EncodeDataSource` implementation of dataSource `tableData()` is just a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableData()`.
+Your dataSource object must implement the `tableData()` instance method which is responsible for returning a list of rows - an array of arrays - that will fill the table. Here is an example row returned by `EncodeDataSource`'s implementation of `tableData()`:
+
+```
+[
+  "hg19",
+  "A549",
+  "-",
+  "RNA-seq",
+  "minus strand signal of all reads",
+  "Thomas Gingeras, CSHL"
+]
+```
+
+In the `EncodeDataSource` implementation of dataSource `tableData()` is just a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableData()`.
 
 ### tableColumns()
 Your dataSource object must implement the `tableColumns()` instance method. This method returns an array of column headings and column widths.
