@@ -81,7 +81,9 @@ Your dataSource object must implement the `tableColumns()` instance method that 
 In the `EncodeDataSource` implementation of dataSource `tableColumns()` is a proxy method that delegates to an `EncodeTableFormat` instance with the method of the same name `tableColumns()`.
 
 ## Example
+Here is code snippet taken from `site/site.js`.
 
+If a pre-existing instance of `EncodeTable` exists `unbindAllMouseHandlers()` must be called before recreating.
 ```
 if (browser.encodeTable) {
 
@@ -90,7 +92,10 @@ if (browser.encodeTable) {
     $e.empty();
     browser.encodeTable = undefined;
 }
+```
 
+Configure column headers and widths and instantiate `EncodeTableFormat`
+```
 columnWidths =
     {
         'Assembly': '10%',
@@ -102,9 +107,18 @@ columnWidths =
     };
 
 encodeTableFormat = new encode.EncodeTableFormat({ columnWidths: columnWidths });
+```
 
+Instantiate`EncodeDataSource` with assembly and tableFormat instance parameters.
+```
 encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genomeId }, encodeTableFormat);
+```
 
+Instantiate`EncodeTable` with:
+* parent jQuery object to host html table
+* hic.Browser instance reference
+* browser instance method to consume table data selected by user during interaction with table
+* dataSource object reference
+```
 browser.encodeTable = new encode.EncodeTable($e, browser, browser.loadTrack, encodeDataSource);
-
 ```
