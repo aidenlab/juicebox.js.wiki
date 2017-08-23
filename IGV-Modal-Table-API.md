@@ -117,8 +117,8 @@ encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genom
 Instantiate`IGVModalTable` with:
 * parent jQuery object to host html table
 * hic.Browser instance reference
-* browser instance method to consume table data selected by user during interaction with table
+* name of browser instance method to consume table data selected by user
 * dataSource object reference
 ```
-browser.encodeTable = new igv.IGVModalTable($e, browser, browser.loadTrack, encodeDataSource);
+browser.encodeTable = new igv.IGVModalTable($e, browser, 'loadTrack', encodeDataSource);
 ```
