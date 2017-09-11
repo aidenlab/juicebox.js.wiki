@@ -114,11 +114,11 @@ Instantiate`EncodeDataSource` with assembly and tableFormat instance parameters.
 encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genomeId }, encodeTableFormat);
 ```
 
-Instantiate`IGVModalTable` with:
-* parent jQuery object to host html table
-* hic.Browser instance reference
-* name of browser instance method to consume table data selected by user
-* dataSource object reference
+Instantiate `IGVModalTable` as follows (see code snippet below):
+* `$e`. Parent jQuery object to host html table
+* `getCurrentBrowser`. Browser retrieval function. A function to return a reference to the current browser object
+* `loadTrack`. String name of browser instance method to consume table data selected by user
+* `encodeDataSource`. DataSource object reference
 ```
-browser.encodeTable = new igv.IGVModalTable($e, browser, 'loadTrack', encodeDataSource);
+browser.encodeTable = new igv.IGVModalTable($e, getCurrentBrowser, 'loadTrack', encodeDataSource);
 ```
