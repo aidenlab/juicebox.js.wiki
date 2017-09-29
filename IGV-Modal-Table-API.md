@@ -2,7 +2,7 @@ The IGV modal table API is a general purpose table display widget. When presente
 
 [[/img/encode-modal-table.jpg|encode modal table]]
 
-This is Boostrap modal widget. See `juicebox-current.html` at the comment `<!-- ENCODE Modal -->`
+This is Boostrap modal widget. See `aidenlab/index.html` at the comment `<!-- ENCODE Modal -->`
 
 The code base consists of three component objects.
 
