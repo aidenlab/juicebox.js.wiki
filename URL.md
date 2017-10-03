@@ -5,11 +5,12 @@ Note:  all parameter values must be URL encoded
 Parameter | Description
 --------- | -----------
 hicUrl  | url to the current .hic file 
-state  | string encoding current state of the map  (see below)  
-colorScale | max value of the current color scale   (optional)
+state  | string encoding current state of the map  (optional, see below)  
+colorScale | max value and rgb components of the map color scale   (optional, see below)
 track | string encoding url to tracks and associated state (optional, see below)
 
-state - comma separated string with following tokens
+
+### state - comma separated string with following tokens
 
 token | description
 ----- | ----------
@@ -21,7 +22,15 @@ token | description
 6  | pixel size  (size of each bin in screen pixels)
 7  | normalization 
 
-track -  string encoding all tracks, with each track section delimited by tripple bars ("|||").  Each track is further delimited by a single bars ("|") with the following tokens.
+### colorScale - comma separated with 4 fields.  The color scale ranges from 0 (white) - max (color)
+token | description
+----- | -----------
+1 | max value (contact map value at maximum color intensity)
+2 | red component of max color (0-255)
+3 | green component of max color (0-255)
+4 | blud component of max color (0-255)
+
+### track -  string encoding all tracks, with each track section delimited by triple bars ("|||").  Track fields are delimited by a single bar ("|") with the following tokens.
 
 token | description
 ----- | --------
