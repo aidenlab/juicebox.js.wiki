@@ -3,17 +3,11 @@ These are the CSS and Javascript files JuiceboxJS depends on:
 
 ```JavaScript
 <!-- CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/redmond/jquery-ui.css"/>
 <link rel="stylesheet" href="https://igv.org/web/beta/igv-beta.css">
 <link rel="stylesheet" href="http://igv.org/web/jb/test/dist/juicebox.css">
 
 <!-- Javascript -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
-<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
-<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 <script src="https://igv.org/web/beta/igv-beta.min.js"></script>
 <script src="http://igv.org/web/jb/test/dist/juicebox.js"></script>
 ```
@@ -30,9 +24,9 @@ Add the following script
 
 ```JavaScript
 <script type="text/javascript">
-    $(document).ready(function () {
-
-        var browser = hic.createBrowser($('#app-container'));
+     document.addEventListener("DOMContentLoaded", function () {
+        var appContainer = document.getElementById("app-container);
+        var browser = hic.createBrowser(appContainer);
     });
 </script>
 
