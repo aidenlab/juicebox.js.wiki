@@ -148,6 +148,14 @@ Rendered table:
 [[/img/igv-modal-table-parts.png|igv modal table parts]]
 
 
+`browserRetrievalFunction` is self explainatory
+
+`browserLoadFunction` is the string name of the function the browser uses to load one or more tracks.
+
+`dataSource` is self explainatory
+
+Here the call to instantiate a modal table instance:
+
 ```
 browser.encodeTable = new igv.IGVModalTable(config);
 ```
