@@ -83,13 +83,10 @@ In the `EncodeDataSource` implementation of dataSource `tableColumns()` is a pro
 ## Example
 Here is code snippet taken from `site/site.js`.
 
-If a pre-existing instance of `IGVModalTable` exists `unbindAllMouseHandlers()` must be called before recreating.
+If a pre-existing instance of `IGVModalTable` exists then the function `teardown()` must be called before recreating.
 ```
 if (browser.encodeTable) {
-
-    browser.encodeTable.unbindAllMouseHandlers();
-
-    $e.empty();
+    browser.encodeTable.teardown();
     browser.encodeTable = undefined;
 }
 ```
@@ -114,11 +111,43 @@ Instantiate`EncodeDataSource` with assembly and tableFormat instance parameters.
 encodeDataSource = new encode.EncodeDataSource({ genomeID: browser.dataset.genomeId }, encodeTableFormat);
 ```
 
-Instantiate `IGVModalTable` as follows (see code snippet below):
-* `$e`. Parent jQuery object to host html table
-* `getCurrentBrowser`. Browser retrieval function. A function to return a reference to the current browser object
-* `loadTrack`. String name of browser instance method to consume table data selected by user
-* `encodeDataSource`. DataSource object reference
+We instantiate a `IGVModalTable` instance with a configuration object:
+
 ```
-browser.encodeTable = new igv.IGVModalTable($e, getCurrentBrowser, 'loadTrack', encodeDataSource);
+var retrieveBrowser,
+    myDataSource;
+    
+    retrieveBrowser = function () {
+        // declared previously
+        return browser
+    }
+    
+    myDataSource = new igv.EncodeDataSource({ genomeID: 'hg19' }, encodeTableFormat);
+    
+config =
+    {
+        $modal:$('#encodeModal'),
+        $modalBody:$('#encodeModalBody'),
+        $modalTopCloseButton: $('#encodeModalTopCloseButton'),
+        $modalBottomCloseButton: $('#encodeModalBottomCloseButton'),
+        $modalGoButton: $('#encodeModalGoButton'),
+        browserRetrievalFunction:retrieveBrowser,
+        browserLoadFunction:'loadTracksWithConfigList',
+        dataSource:myDataSource
+    };
+
+```
+The above configuration object refers to jQuery objects corresponding to parts of the modal table.
+
+Here we color code the parts of the modal table.
+
+Html:
+[[/img/igv-modal-table-parts-labeled.png|igv modal table parts labeled]]
+
+Rendered table:
+[[/img/igv-modal-table-parts.png|igv modal table parts]]
+
+
+```
+browser.encodeTable = new igv.IGVModalTable(config);
 ```
